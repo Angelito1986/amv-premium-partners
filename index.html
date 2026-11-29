@@ -1,0 +1,1658 @@
+﻿<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AMV Premium Partners — Human + AI Offshore Operations &amp; Automation</title>
+  <meta name="description" content="AMV Premium Partners connects U.S. healthcare and growth companies with AI workflow automation and vetted offshore pods." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 84'%3E%3Cpolygon points='22,68 42,26 56,56 46,68 38,48 31,68' fill='%2318181B'/%3E%3Cpolygon points='62,16 74,16 74,44 82,36 88,43 68,64 62,56' fill='%2318181B'/%3E%3Cpolygon points='10,68 34,16 46,16 62,52 74,16 86,16 64,68 52,68 40,38 28,68' fill='%237B52FF'/%3E%3Crect x='24' y='46' width='32' height='9' fill='%237B52FF'/%3E%3Cpolygon points='60,54 71,44 80,62 96,35 88,28 110,20 109,44 102,38 82,74 72,74' fill='%23B8FF1A'/%3E%3C/svg%3E" />
+
+  <!-- Google Fonts: Plus Jakarta Sans & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace'],
+          },
+          colors: {
+            obsidian: '#111318',
+            slatebody: '#5C6270',
+            coolgray: '#F5F6F8',
+            lime: {
+              electric: '#B8FF1A',
+              bright: '#A8F500',
+              soft: '#ECFFC2',
+            },
+            violet: {
+              brand: '#7B52FF',
+              hover: '#693DF7',
+              soft: '#F1ECFF',
+            }
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    body {
+      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+      color: #111318;
+      background-color: #FFFFFF;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Custom Range Slider for Savings Calculator */
+    input[type="range"].amv-slider {
+      -webkit-appearance: none;
+      appearance: none;
+      background: transparent;
+      cursor: pointer;
+    }
+    input[type="range"].amv-slider::-webkit-slider-runnable-track {
+      height: 8px;
+      border-radius: 999px;
+      background: #E2E5EC;
+    }
+    input[type="range"].amv-slider::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 22px;
+      height: 22px;
+      border-radius: 999px;
+      background: #7B52FF;
+      border: 3px solid #FFFFFF;
+      box-shadow: 0 2px 8px rgba(17, 19, 24, 0.25);
+      margin-top: -7px;
+      transition: transform 0.15s ease;
+    }
+    input[type="range"].amv-slider::-webkit-slider-thumb:hover {
+      transform: scale(1.1);
+    }
+    input[type="range"].amv-slider::-moz-range-track {
+      height: 8px;
+      border-radius: 999px;
+      background: #E2E5EC;
+    }
+    input[type="range"].amv-slider::-moz-range-thumb {
+      width: 22px;
+      height: 22px;
+      border-radius: 999px;
+      background: #7B52FF;
+      border: 3px solid #FFFFFF;
+      box-shadow: 0 2px 8px rgba(17, 19, 24, 0.25);
+    }
+
+    section[id],
+    details[id] {
+      scroll-margin-top: 5.5rem;
+    }
+  </style>
+</head>
+<body class="bg-white text-obsidian selection:bg-lime-electric selection:text-obsidian overflow-x-hidden">
+
+  <!-- ===================================================================== -->
+  <!-- 1. TOP NAVIGATION BAR                                                 -->
+  <!-- ===================================================================== -->
+  <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200/70">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
+      
+      <!-- Brand Identity: Transparent Interlocking AMV Logo Mark + Typography -->
+      <a href="#" class="flex items-center gap-3 group shrink-0" aria-label="AMV Premium Partners Home">
+        <svg class="w-14 h-10 shrink-0 transition-transform duration-200 group-hover:scale-[1.03]" viewBox="0 0 120 84" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <polygon points="22,68 42,26 56,56 46,68 38,48 31,68" fill="#18181B" />
+          <polygon points="62,16 74,16 74,44 82,36 88,43 68,64 62,56" fill="#18181B" />
+          <polygon points="10,68 34,16 46,16 62,52 74,16 86,16 64,68 52,68 40,38 28,68" fill="#7B52FF" />
+          <rect x="24" y="46" width="32" height="9" fill="#7B52FF" />
+          <polygon points="60,54 71,44 80,62 96,35 88,28 110,20 109,44 102,38 82,74 72,74" fill="#B8FF1A" />
+        </svg>
+        <div class="leading-none">
+          <span class="block text-xl sm:text-2xl font-extrabold tracking-tight text-[#18181B]">AMV</span>
+          <span class="block text-[9px] sm:text-[10px] font-bold tracking-[0.2em] uppercase text-[#2A1F4D] mt-1">PREMIUM PARTNERS</span>
+        </div>
+      </a>
+
+      <!-- Center Navigation Links (Ordered to match page section flow) -->
+      <nav class="hidden md:flex items-center gap-7 lg:gap-8 text-sm font-semibold text-slatebody">
+        <a href="#benefits" class="hover:text-obsidian transition-colors">Benefits</a>
+        <a href="#services" class="hover:text-obsidian transition-colors">Services</a>
+        <a href="#calculator" class="hover:text-obsidian transition-colors">Calculator</a>
+        <a href="#npi-demo" class="hover:text-obsidian transition-colors">Live NPI Demo</a>
+        <a href="#compliance" class="hover:text-obsidian transition-colors">Compliance</a>
+        <a href="#faq" class="hover:text-obsidian transition-colors">FAQ</a>
+      </nav>
+
+      <!-- Right Action: Subtle Outlined Pill Button -->
+      <div class="flex items-center gap-2.5">
+        <a href="https://calendly.com/angelitomvirrey/30min" target="_blank" rel="noopener noreferrer"
+          class="inline-flex items-center justify-center px-4 sm:px-5 py-2.5 rounded-xl border border-violet-brand/35 bg-white hover:bg-violet-soft text-violet-brand font-bold text-xs sm:text-sm transition-all">
+          Book Strategy Call
+        </a>
+        <button id="mobile-menu-toggle" type="button" aria-label="Toggle Menu"
+          class="md:hidden p-2.5 rounded-xl border border-slate-200 text-obsidian hover:bg-coolgray">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Menu -->
+    <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-slate-100 px-4 py-4 space-y-1.5">
+      <a href="#benefits" class="block px-3 py-2.5 rounded-xl text-sm font-semibold text-obsidian hover:bg-coolgray">Benefits</a>
+      <a href="#services" class="block px-3 py-2.5 rounded-xl text-sm font-semibold text-obsidian hover:bg-coolgray">Services</a>
+      <a href="#calculator" class="block px-3 py-2.5 rounded-xl text-sm font-semibold text-obsidian hover:bg-coolgray">Calculator</a>
+      <a href="#npi-demo" class="block px-3 py-2.5 rounded-xl text-sm font-semibold text-obsidian hover:bg-coolgray">Live NPI Demo</a>
+      <a href="#compliance" class="block px-3 py-2.5 rounded-xl text-sm font-semibold text-obsidian hover:bg-coolgray">Compliance</a>
+      <a href="#faq" class="block px-3 py-2.5 rounded-xl text-sm font-semibold text-obsidian hover:bg-coolgray">FAQ</a>
+    </div>
+  </header>
+
+  <!-- ===================================================================== -->
+  <!-- SECTION 1 — HERO (bg-coolgray)                                        -->
+  <!-- ===================================================================== -->
+  <section id="hero" class="relative bg-coolgray border-b border-slate-200/70 pt-12 pb-20 lg:pt-20 lg:pb-28 overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 items-center">
+        
+        <!-- Left Column: Editorial Headline, Purple Marker Stroke, Social Proof -->
+        <div class="lg:col-span-6 space-y-6">
+          <div class="inline-flex items-center gap-2.5 p-1.5 pr-4 rounded-full bg-lime-soft border border-lime-electric/70 max-w-full">
+            <span class="px-3 py-1 rounded-full bg-lime-electric text-obsidian text-xs font-extrabold tracking-tight shrink-0">
+              Advisory
+            </span>
+            <span class="text-xs font-bold text-obsidian truncate">
+              Human + AI Offshore Operations &amp; Automation
+            </span>
+            <svg class="w-3.5 h-3.5 text-obsidian shrink-0" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6l6 6-6 6" />
+            </svg>
+          </div>
+
+          <h1 class="text-4xl sm:text-5xl lg:text-[62px] font-extrabold text-obsidian tracking-[-0.035em] leading-[1.06]">
+            Ease your
+            <span class="relative inline-block">
+              <span class="relative z-10">mind</span>
+              <svg class="absolute -bottom-1.5 left-0 w-full h-3.5 text-violet-brand pointer-events-none" viewBox="0 0 180 18" fill="none" preserveAspectRatio="none" aria-hidden="true">
+                <path d="M4 11C42 5 118 4 176 9" stroke="currentColor" stroke-width="4.5" stroke-linecap="round" />
+                <path d="M14 15C58 10 124 10 166 13" stroke="currentColor" stroke-width="3" stroke-linecap="round" opacity="0.7" />
+              </svg>
+            </span>
+            <br class="hidden sm:inline" />
+            on business operations.
+          </h1>
+
+          <p class="text-base sm:text-lg text-slatebody leading-relaxed max-w-xl">
+            AMV Premium Partners pairs custom AI workflow automation with dedicated offshore specialists across Healthcare RCM, Real Estate, E-Commerce, B2B Sales, Legal, Finance, and Home Services—eliminating overhead while scaling daily execution.
+          </p>
+
+          <!-- Trust Avatars + 5-Star Rating -->
+          <div class="pt-2 flex flex-wrap items-center gap-4">
+            <div class="flex -space-x-2.5">
+              <div class="w-9 h-9 rounded-full bg-obsidian text-white border-2 border-coolgray flex items-center justify-center text-xs font-extrabold">DR</div>
+              <div class="w-9 h-9 rounded-full bg-violet-brand text-white border-2 border-coolgray flex items-center justify-center text-xs font-extrabold">MK</div>
+              <div class="w-9 h-9 rounded-full bg-lime-electric text-obsidian border-2 border-coolgray flex items-center justify-center text-xs font-extrabold">JT</div>
+              <div class="w-9 h-9 rounded-full bg-slate-700 text-white border-2 border-coolgray flex items-center justify-center text-xs font-extrabold">AL</div>
+            </div>
+            <div class="space-y-0.5">
+              <div class="flex items-center gap-1 text-amber-400" aria-label="5 out of 5 stars">
+                <svg width="0" height="0" class="absolute" aria-hidden="true">
+                  <symbol id="star" viewBox="0 0 20 20">
+                    <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                  </symbol>
+                </svg>
+                <svg class="w-4 h-4 fill-current"><use href="#star" /></svg>
+                <svg class="w-4 h-4 fill-current"><use href="#star" /></svg>
+                <svg class="w-4 h-4 fill-current"><use href="#star" /></svg>
+                <svg class="w-4 h-4 fill-current"><use href="#star" /></svg>
+                <svg class="w-4 h-4 fill-current"><use href="#star" /></svg>
+              </div>
+              <p class="text-xs font-bold text-obsidian">Trusted by U.S. Healthcare &amp; Growth Teams</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Column: Floating Lead Capture Card + Hand-Drawn Starburst & Scribble Vectors -->
+        <div class="lg:col-span-6 relative">
+          <div class="relative max-w-lg mx-auto lg:ml-auto">
+            <!-- Hand-Drawn Black Starburst (Top-Left) -->
+            <svg class="hidden sm:block absolute -top-11 -left-14 w-36 h-36 text-obsidian pointer-events-none select-none z-0" viewBox="0 0 160 160" fill="none" aria-hidden="true">
+              <g stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+                <line x1="80" y1="80" x2="80" y2="12" /><line x1="80" y1="80" x2="104" y2="16" /><line x1="80" y1="80" x2="126" y2="28" /><line x1="80" y1="80" x2="142" y2="48" />
+                <line x1="80" y1="80" x2="148" y2="74" /><line x1="80" y1="80" x2="144" y2="102" /><line x1="80" y1="80" x2="128" y2="126" /><line x1="80" y1="80" x2="102" y2="142" />
+                <line x1="80" y1="80" x2="74" y2="148" /><line x1="80" y1="80" x2="48" y2="140" /><line x1="80" y1="80" x2="26" y2="124" /><line x1="80" y1="80" x2="14" y2="98" />
+                <line x1="80" y1="80" x2="12" y2="70" /><line x1="80" y1="80" x2="22" y2="44" /><line x1="80" y1="80" x2="42" y2="24" /><line x1="80" y1="80" x2="62" y2="14" />
+              </g>
+              <circle cx="80" cy="80" r="14" fill="#F5F6F8" />
+            </svg>
+
+            <!-- Hand-Drawn Diagonal Scribble (Bottom-Right) -->
+            <svg class="hidden sm:block absolute -bottom-10 -right-10 w-44 h-36 text-obsidian pointer-events-none select-none z-0" viewBox="0 0 180 140" fill="none" aria-hidden="true">
+              <path d="M22 44 L88 14 L26 60 L114 18 L32 76 L138 24 L40 92 L156 36 L52 108 L164 52 L68 122 L168 72 L94 128 L166 92 L124 132" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+
+            <!-- Floating White Form Card -->
+            <div id="hero-form-card" class="relative z-10 bg-white rounded-3xl p-6 sm:p-8 shadow-[0_24px_60px_-15px_rgba(17,19,24,0.12)] border border-slate-200/80 transition-shadow">
+              <form id="hero-lead-form" novalidate class="space-y-4">
+                <div class="text-center space-y-1.5 pb-1">
+                  <h2 class="text-xl sm:text-2xl font-extrabold text-obsidian tracking-tight">Secure your pod now</h2>
+                  <p class="text-xs text-slatebody leading-relaxed max-w-xs mx-auto">Scope your custom AI workflow build or dedicated offshore team with AMV Premium Partners.</p>
+                </div>
+
+                <div id="hero-form-error" class="hidden p-3 rounded-xl bg-rose-50 border border-rose-200 text-rose-700 text-xs font-semibold text-center">
+                  Please enter your Full Name, a valid Work Email, and Company Name.
+                </div>
+
+                <div>
+                  <label for="heroFullName" class="sr-only">Full Name</label>
+                  <input type="text" id="heroFullName" name="fullName" required placeholder="Your full name"
+                    class="w-full px-4 py-3 rounded-xl bg-coolgray border border-transparent focus:border-violet-brand focus:bg-white text-obsidian placeholder-slate-400 text-sm font-medium focus:outline-none transition" />
+                </div>
+
+                <div>
+                  <label for="heroWorkEmail" class="sr-only">Work Email</label>
+                  <input type="email" id="heroWorkEmail" name="workEmail" required placeholder="Your work email"
+                    class="w-full px-4 py-3 rounded-xl bg-coolgray border border-transparent focus:border-violet-brand focus:bg-white text-obsidian placeholder-slate-400 text-sm font-medium focus:outline-none transition" />
+                </div>
+
+                <div>
+                  <label for="heroCompanyName" class="sr-only">Company Name</label>
+                  <input type="text" id="heroCompanyName" name="companyName" required placeholder="Company or practice name"
+                    class="w-full px-4 py-3 rounded-xl bg-coolgray border border-transparent focus:border-violet-brand focus:bg-white text-obsidian placeholder-slate-400 text-sm font-medium focus:outline-none transition" />
+                </div>
+
+                <!-- CMS Verified NPI Badge (Populated automatically from Live NPI Demo) -->
+                <div id="hero-verified-npi-pill" class="hidden items-center justify-between gap-2 px-3.5 py-2 rounded-xl bg-lime-soft border border-lime-electric text-xs">
+                  <div class="flex items-center gap-2 font-bold text-obsidian">
+                    <span class="w-2 h-2 rounded-full bg-emerald-600"></span>
+                    <span>CMS Verified NPI: <span id="hero-verified-npi-code" class="font-mono"></span></span>
+                  </div>
+                  <button type="button" id="hero-clear-npi-btn" class="text-[11px] font-bold text-slatebody hover:text-obsidian">Clear</button>
+                </div>
+                <input type="hidden" id="heroVerifiedNpi" name="verifiedNpi" value="" />
+
+                <div>
+                  <label for="heroServiceTrack" class="sr-only">Primary Service Track</label>
+                  <select id="heroServiceTrack" name="serviceTrack"
+                    class="w-full px-4 py-3 rounded-xl bg-coolgray border border-transparent focus:border-violet-brand focus:bg-white text-obsidian text-sm font-semibold focus:outline-none transition">
+                    <option value="Healthcare RCM & Medical Billing">Healthcare RCM &amp; Medical Billing</option>
+                    <option value="AI Workflow & Operations Automation">AI Workflow &amp; Operations Automation</option>
+                    <option value="Real Estate & Property Management">Real Estate &amp; Property Management</option>
+                    <option value="E-Commerce & Retail CX">E-Commerce &amp; Retail CX</option>
+                    <option value="B2B Sales Development SDR/BDR">B2B Sales Development SDR/BDR</option>
+                    <option value="Legal & Insurance Back-Office">Legal &amp; Insurance Back-Office</option>
+                    <option value="Bookkeeping & Finance Admin">Bookkeeping &amp; Finance Admin</option>
+                    <option value="Home Services & Construction Dispatch">Home Services &amp; Construction Dispatch</option>
+                  </select>
+                </div>
+
+                <div>
+                  <label for="heroScopeSize" class="sr-only">Team or Scope Size</label>
+                  <select id="heroScopeSize" name="scopeSize"
+                    class="w-full px-4 py-3 rounded-xl bg-coolgray border border-transparent focus:border-violet-brand focus:bg-white text-obsidian text-sm font-semibold focus:outline-none transition">
+                    <option value="1-2 FTEs">1–2 Dedicated FTEs</option>
+                    <option value="3-5 FTEs">3–5 Dedicated FTEs</option>
+                    <option value="6+ FTEs">6+ Dedicated FTEs</option>
+                    <option value="Custom AI Automation Build">Custom AI Automation Build</option>
+                  </select>
+                </div>
+
+                <button type="submit" id="hero-submit-btn"
+                  class="w-full py-3.5 px-6 rounded-xl bg-violet-brand hover:bg-violet-hover text-white font-bold text-sm shadow-md shadow-violet-brand/25 transition-all flex items-center justify-center gap-2">
+                  <span id="hero-submit-label">Request Advisory Match</span>
+                  <svg id="hero-submit-spinner" class="hidden animate-spin w-4 h-4 text-white" fill="none" viewBox="0 0 24 24">
+                    <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+                    <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4z"></path>
+                  </svg>
+                </button>
+
+                <p class="text-[11px] text-slatebody text-center leading-relaxed pt-0.5">
+                  Independent client-side advisory. Direct HIPAA BAAs &amp; SLAs executed with accredited delivery partners upon introduction.
+                </p>
+              </form>
+
+              <!-- Confirmation State -->
+              <div id="hero-confirmation-state" class="hidden space-y-5">
+                <div class="p-4 rounded-2xl bg-lime-soft/70 border border-lime-electric text-obsidian space-y-1.5">
+                  <div class="inline-flex items-center gap-1.5 text-xs font-extrabold uppercase tracking-wider text-obsidian">
+                    <svg class="w-4 h-4 text-obsidian" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                    </svg>
+                    Advisory Match Logged
+                  </div>
+                  <h3 class="text-lg font-extrabold text-obsidian">You’re on the priority calendar, <span id="confirm-first-name">Partner</span></h3>
+                  <p class="text-xs text-slatebody leading-relaxed">
+                    Scoped for <strong id="confirm-company-name" class="text-obsidian">your team</strong> under <strong id="confirm-service-track" class="text-obsidian">Healthcare RCM</strong>. Lock in your 30-minute strategy review below.
+                  </p>
+                </div>
+
+                <a href="https://calendly.com/angelitomvirrey/30min" target="_blank" rel="noopener noreferrer"
+                  class="w-full py-3.5 px-5 rounded-xl bg-violet-brand hover:bg-violet-hover text-white font-bold text-sm shadow-md shadow-violet-brand/25 transition-all flex items-center justify-center gap-2">
+                  <span>Book 30-Min Strategy Call</span>
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
+                  </svg>
+                </a>
+
+                <details class="group rounded-xl bg-coolgray border border-slate-200/80 p-3">
+                  <summary class="flex items-center justify-between cursor-pointer text-xs font-bold text-obsidian list-none">
+                    <span>Webhook-Ready CRM Payload (JSON)</span>
+                    <span class="text-violet-brand group-open:rotate-180 transition-transform">
+                      <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+                      </svg>
+                    </span>
+                  </summary>
+                  <div class="mt-3 space-y-2">
+                    <div class="flex justify-end">
+                      <button type="button" id="copy-payload-btn" class="text-[11px] font-bold text-violet-brand hover:underline">Copy Payload</button>
+                    </div>
+                    <pre id="hero-json-output" class="p-3 rounded-lg bg-obsidian text-lime-electric font-mono text-[11px] overflow-x-auto leading-relaxed"></pre>
+                  </div>
+                </details>
+
+                <button type="button" id="hero-reset-btn" class="w-full text-xs font-bold text-slatebody hover:text-obsidian transition-colors">
+                  Submit another request
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- SECTION 2 — WHY AMV / BENEFITS (bg-white)                             -->
+  <!-- ===================================================================== -->
+  <section id="benefits" class="py-16 lg:py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-2xl space-y-3 mb-12">
+        <span class="inline-block px-3.5 py-1 rounded-full bg-violet-soft text-violet-brand text-xs font-extrabold uppercase tracking-wider">Why AMV</span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold tracking-[-0.03em] leading-[1.12]">Lower overhead. Faster execution. Zero lock-in.</h2>
+        <p class="text-sm sm:text-base text-slatebody leading-relaxed">Automation removes the repetitive work, and a dedicated offshore pod handles what still needs a human—aligned directly to your U.S. operating hours.</p>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+        <div class="rounded-2xl bg-coolgray border border-slate-200/80 p-6 flex flex-col justify-between gap-4 hover:border-violet-brand/40 transition-colors">
+          <div class="space-y-2.5">
+            <span class="inline-block px-2.5 py-1 rounded-lg bg-lime-electric text-obsidian text-[10px] font-extrabold uppercase tracking-wider">Cost Efficiency</span>
+            <p class="text-3xl sm:text-4xl font-extrabold text-obsidian tracking-tight">40–55%</p>
+            <h3 class="text-base font-extrabold text-obsidian">Lower labor cost</h3>
+          </div>
+          <p class="text-xs text-slatebody leading-relaxed">Dedicated offshore pods reduce payroll overhead compared to equivalent U.S. hires. Model your exact numbers in the calculator below.</p>
+        </div>
+
+        <div class="rounded-2xl bg-coolgray border border-slate-200/80 p-6 flex flex-col justify-between gap-4 hover:border-violet-brand/40 transition-colors">
+          <div class="space-y-2.5">
+            <span class="inline-block px-2.5 py-1 rounded-lg bg-violet-soft text-violet-brand text-[10px] font-extrabold uppercase tracking-wider">Rapid Engineering</span>
+            <p class="text-3xl sm:text-4xl font-extrabold text-obsidian tracking-tight">7–14 days</p>
+            <h3 class="text-base font-extrabold text-obsidian">AI builds live fast</h3>
+          </div>
+          <p class="text-xs text-slatebody leading-relaxed">Custom workflows in Make.com, n8n, Apps Script, HubSpot, or GoHighLevel launch in under two weeks.</p>
+        </div>
+
+        <div class="rounded-2xl bg-coolgray border border-slate-200/80 p-6 flex flex-col justify-between gap-4 hover:border-violet-brand/40 transition-colors">
+          <div class="space-y-2.5">
+            <span class="inline-block px-2.5 py-1 rounded-lg bg-lime-electric text-obsidian text-[10px] font-extrabold uppercase tracking-wider">Pod Deployment</span>
+            <p class="text-3xl sm:text-4xl font-extrabold text-obsidian tracking-tight">2–3 wks</p>
+            <h3 class="text-base font-extrabold text-obsidian">Pods onboarded</h3>
+          </div>
+          <p class="text-xs text-slatebody leading-relaxed">Candidate shortlisting, SOP alignment, and system credentialing for 1–5+ FTE pods across U.S. time zones.</p>
+        </div>
+
+        <div class="rounded-2xl bg-coolgray border border-slate-200/80 p-6 flex flex-col justify-between gap-4 hover:border-violet-brand/40 transition-colors">
+          <div class="space-y-2.5">
+            <span class="inline-block px-2.5 py-1 rounded-lg bg-violet-soft text-violet-brand text-[10px] font-extrabold uppercase tracking-wider">Full IP Ownership</span>
+            <p class="text-3xl sm:text-4xl font-extrabold text-obsidian tracking-tight">100%</p>
+            <h3 class="text-base font-extrabold text-obsidian">You own the stack</h3>
+          </div>
+          <p class="text-xs text-slatebody leading-relaxed">Automations are built inside your own cloud accounts, so every script, webhook, and dataset remains yours.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- SECTION 3 — SERVICES / CAPABILITIES (bg-coolgray)                     -->
+  <!-- ===================================================================== -->
+  <section id="services" class="py-16 lg:py-24 bg-coolgray border-y border-slate-200/70">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+        <div class="max-w-2xl space-y-3">
+          <span class="inline-block px-3.5 py-1 rounded-full bg-lime-electric text-obsidian text-xs font-extrabold uppercase tracking-wider">Services &amp; Capabilities</span>
+          <h2 class="text-3xl sm:text-4xl font-extrabold tracking-[-0.03em] leading-[1.12]">Pick a track. We scope the rest.</h2>
+          <p class="text-sm sm:text-base text-slatebody leading-relaxed">Select any capability below to pre-fill the advisory request form at the top of the page.</p>
+        </div>
+        <a href="#calculator" class="inline-flex items-center gap-2 text-xs font-extrabold text-violet-brand hover:underline shrink-0">
+          <span>Compare savings &amp; workflows below</span>
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg>
+        </a>
+      </div>
+
+      <!-- Populated dynamically from unified TRACKS data -->
+      <div id="services-grid" class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5"></div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- SECTION 4 — INTERACTIVE ROI & OPERATIONS HUB (bg-white)               -->
+  <!-- ===================================================================== -->
+  <section id="calculator" class="py-16 lg:py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10">
+        <div class="max-w-2xl space-y-3">
+          <span class="inline-block px-3.5 py-1 rounded-full bg-violet-soft text-violet-brand text-xs font-extrabold uppercase tracking-wider">Interactive ROI &amp; Operations Hub</span>
+          <h2 class="text-3xl sm:text-4xl font-extrabold tracking-[-0.03em] leading-[1.12]">Model savings, simulate AI workflows, or scope a pod</h2>
+          <p class="text-sm sm:text-base text-slatebody leading-relaxed">Switch tabs below to benchmark annual labor and AI efficiency gains, run a live 4-node automation preview, or inspect dedicated pod roles by industry.</p>
+        </div>
+
+        <!-- Interactive Tab Switcher -->
+        <div role="tablist" aria-label="ROI and Operations Hub Tabs" class="inline-flex flex-wrap sm:flex-nowrap p-1.5 rounded-2xl bg-coolgray border border-slate-200/80 gap-1 self-start lg:self-end">
+          <button type="button" role="tab" aria-selected="true" aria-controls="hub-panel-savings" data-hub-tab="savings"
+            class="hub-tab-btn px-4 py-2.5 rounded-xl bg-obsidian text-lime-electric text-xs font-extrabold transition-all flex items-center gap-2 shadow-sm">
+            <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
+            <span>Savings &amp; FTE Calculator</span>
+          </button>
+          <button type="button" role="tab" aria-selected="false" aria-controls="hub-panel-simulator" data-hub-tab="simulator"
+            class="hub-tab-btn px-4 py-2.5 rounded-xl text-slatebody hover:text-obsidian text-xs font-extrabold transition-all flex items-center gap-2">
+            <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" /></svg>
+            <span>AI Workflow Simulator</span>
+          </button>
+          <button type="button" role="tab" aria-selected="false" aria-controls="hub-panel-verticals" data-hub-tab="verticals"
+            class="hub-tab-btn px-4 py-2.5 rounded-xl text-slatebody hover:text-obsidian text-xs font-extrabold transition-all flex items-center gap-2">
+            <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10" /></svg>
+            <span>Vertical Pod Explorer</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Unified Interactive Tabbed Workspace -->
+      <div class="rounded-3xl bg-coolgray border border-slate-200/80 p-6 sm:p-8 lg:p-10 shadow-sm">
+
+        <!-- TAB 1: SAVINGS & FTE CALCULATOR -->
+        <div id="hub-panel-savings" role="tabpanel" class="hub-tab-panel grid lg:grid-cols-12 gap-8 items-stretch">
+          <div class="lg:col-span-6 flex flex-col justify-between space-y-6">
+            <div class="space-y-5">
+              <div>
+                <label for="bento-vertical-select" class="block text-xs font-extrabold uppercase tracking-wider text-slatebody mb-2">Select Operational Function</label>
+                <select id="bento-vertical-select" class="w-full px-4 py-3.5 rounded-xl bg-white border border-slate-200 text-sm font-bold text-obsidian focus:outline-none focus:border-violet-brand shadow-sm">
+                  <option value="Healthcare RCM & Medical Billing" data-us="62000" data-pod="28000">Healthcare RCM &amp; Medical Billing</option>
+                  <option value="Real Estate & Property Management" data-us="58000" data-pod="26000">Real Estate &amp; Property Management</option>
+                  <option value="E-Commerce & Retail CX" data-us="52000" data-pod="24000">E-Commerce &amp; Retail CX</option>
+                  <option value="B2B Sales Development SDR/BDR" data-us="70000" data-pod="32000">B2B Sales Development (SDR/BDR)</option>
+                  <option value="Legal & Insurance Back-Office" data-us="64000" data-pod="30000">Legal &amp; Insurance Back-Office</option>
+                  <option value="Bookkeeping & Finance Admin" data-us="60000" data-pod="27000">Bookkeeping &amp; Finance Admin</option>
+                  <option value="Home Services & Construction Dispatch" data-us="50000" data-pod="23000">Home Services &amp; Construction Dispatch</option>
+                </select>
+              </div>
+
+              <div class="p-5 rounded-2xl bg-white border border-slate-200/80 space-y-3">
+                <div class="flex items-center justify-between">
+                  <label for="bento-fte-slider" class="text-xs font-extrabold uppercase tracking-wider text-slatebody">Dedicated Pod Size</label>
+                  <span id="calc-fte-badge" class="px-3 py-1 rounded-full bg-violet-soft text-violet-brand text-xs font-extrabold">3 FTEs</span>
+                </div>
+                <input id="bento-fte-slider" type="range" min="1" max="10" value="3" class="amv-slider w-full" />
+                <div class="flex justify-between text-[11px] font-semibold text-slatebody">
+                  <span>1 FTE</span>
+                  <span>5 FTEs</span>
+                  <span>10 FTEs</span>
+                </div>
+              </div>
+
+              <label class="flex items-center justify-between gap-4 rounded-2xl bg-white border border-slate-200/80 px-5 py-4 cursor-pointer hover:border-violet-brand/50 transition-colors">
+                <div>
+                  <span class="block text-sm font-extrabold text-obsidian">Include AI Workflow Automation Layer</span>
+                  <span class="block text-xs text-slatebody mt-0.5">Adds ~17.5% throughput efficiency gain per FTE via Make, n8n &amp; Apps Script</span>
+                </div>
+                <input id="bento-ai-toggle" type="checkbox" checked class="w-5 h-5 accent-[#7B52FF] shrink-0" />
+              </label>
+            </div>
+
+            <p class="text-[11px] text-slatebody leading-relaxed">
+              Illustrative estimate comparing blended U.S. fully burdened salaries against AMV offshore pod benchmarks. Exact pricing is confirmed on your 30-minute strategy call.
+            </p>
+          </div>
+
+          <div class="lg:col-span-6 rounded-2xl bg-obsidian p-6 sm:p-8 text-white flex flex-col justify-between gap-6">
+            <div class="space-y-5">
+              <div class="flex flex-wrap items-start justify-between gap-4">
+                <div>
+                  <p class="text-xs font-extrabold uppercase tracking-wider text-slate-400">Estimated Annual Savings</p>
+                  <p id="bento-savings-total" class="text-4xl sm:text-5xl font-extrabold text-lime-electric tracking-tight mt-1">$134,550</p>
+                </div>
+                <div class="px-3.5 py-2 rounded-xl bg-white/10 border border-white/10 text-right">
+                  <span class="block text-[10px] font-bold uppercase tracking-wider text-slate-400">Monthly Impact</span>
+                  <span id="calc-monthly" class="text-base font-extrabold text-white">$11,213/mo</span>
+                </div>
+              </div>
+
+              <div class="p-4 rounded-2xl bg-white/5 border border-white/10 space-y-3.5">
+                <div class="space-y-1.5">
+                  <div class="flex items-center justify-between text-xs">
+                    <span class="font-semibold text-slate-300">U.S. In-House Equivalent</span>
+                    <span id="calc-us-total" class="font-mono font-bold text-white">$186,000/yr</span>
+                  </div>
+                  <div class="w-full h-2.5 rounded-full bg-white/10 overflow-hidden">
+                    <div class="h-full rounded-full bg-slate-400 w-full"></div>
+                  </div>
+                </div>
+
+                <div class="space-y-1.5">
+                  <div class="flex items-center justify-between text-xs">
+                    <span class="font-semibold text-lime-electric">AMV Human + AI Pod</span>
+                    <span id="calc-pod-total" class="font-mono font-bold text-lime-electric">$84,000/yr</span>
+                  </div>
+                  <div class="w-full h-2.5 rounded-full bg-white/10 overflow-hidden">
+                    <div id="calc-pod-bar" class="h-full rounded-full bg-lime-electric transition-all duration-300" style="width: 45%"></div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="grid grid-cols-3 gap-3">
+                <div class="p-3.5 rounded-xl bg-white/5 border border-white/10">
+                  <span class="block text-[10px] font-bold uppercase tracking-wider text-slate-400">Direct Labor</span>
+                  <strong id="calc-direct" class="block text-sm sm:text-base font-extrabold text-white mt-0.5">$102,000</strong>
+                </div>
+                <div class="p-3.5 rounded-xl bg-white/5 border border-white/10">
+                  <span class="block text-[10px] font-bold uppercase tracking-wider text-slate-400">AI Efficiency</span>
+                  <strong id="calc-ai" class="block text-sm sm:text-base font-extrabold text-lime-electric mt-0.5">$32,550</strong>
+                </div>
+                <div class="p-3.5 rounded-xl bg-white/5 border border-white/10">
+                  <span class="block text-[10px] font-bold uppercase tracking-wider text-slate-400">Total Impact</span>
+                  <strong id="calc-pct" class="block text-sm sm:text-base font-extrabold text-white mt-0.5">72%</strong>
+                </div>
+              </div>
+            </div>
+
+            <button type="button" id="lock-pod-estimate-btn"
+              class="w-full py-3.5 px-6 rounded-xl bg-violet-brand hover:bg-violet-hover text-white font-bold text-sm shadow-lg shadow-violet-brand/30 transition-all flex items-center justify-center gap-2">
+              <span>Lock In This Pod Estimate</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6l6 6-6 6" /></svg>
+            </button>
+          </div>
+        </div>
+
+        <!-- TAB 2: AI WORKFLOW SIMULATOR -->
+        <div id="hub-panel-simulator" role="tabpanel" class="hub-tab-panel hidden space-y-6">
+          <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4 pb-2 border-b border-slate-200/80">
+            <div class="flex flex-wrap gap-2">
+              <button type="button" data-wf-id="eligibility"
+                class="wf-select-btn px-3.5 py-2 rounded-xl bg-obsidian text-lime-electric text-xs font-extrabold transition-colors">
+                Healthcare Eligibility &amp; Prior Auth
+              </button>
+              <button type="button" data-wf-id="speedtolead"
+                class="wf-select-btn px-3.5 py-2 rounded-xl bg-white border border-slate-200 text-obsidian hover:border-violet-brand text-xs font-extrabold transition-colors">
+                Speed-to-Lead &amp; AI Receptionist
+              </button>
+              <button type="button" data-wf-id="enrichment"
+                class="wf-select-btn px-3.5 py-2 rounded-xl bg-white border border-slate-200 text-obsidian hover:border-violet-brand text-xs font-extrabold transition-colors">
+                Automated B2B Lead Enrichment
+              </button>
+              <button type="button" data-wf-id="reconciliation"
+                class="wf-select-btn px-3.5 py-2 rounded-xl bg-white border border-slate-200 text-obsidian hover:border-violet-brand text-xs font-extrabold transition-colors">
+                Invoice &amp; AP/AR Reconciliation
+              </button>
+            </div>
+
+            <button type="button" id="run-wf-sim-btn"
+              class="px-5 py-2.5 rounded-xl bg-lime-electric hover:bg-lime-bright text-obsidian font-extrabold text-xs transition-all flex items-center justify-center gap-2 shrink-0 shadow-sm">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z" /><path stroke-linecap="round" stroke-linejoin="round" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
+              <span id="run-wf-sim-label">Run Live Simulation</span>
+            </button>
+          </div>
+
+          <div id="wf-nodes-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4"></div>
+
+          <div class="rounded-2xl bg-obsidian p-6 text-white flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+            <div class="grid grid-cols-3 gap-4 sm:gap-8">
+              <div>
+                <span class="block text-[10px] font-bold uppercase tracking-wider text-slate-400">Weekly Hours Reclaimed</span>
+                <strong id="wf-metric-hours" class="block text-xl sm:text-2xl font-extrabold text-lime-electric mt-0.5">18.5 hrs/wk</strong>
+              </div>
+              <div>
+                <span class="block text-[10px] font-bold uppercase tracking-wider text-slate-400">Manual Error Drop</span>
+                <strong id="wf-metric-error" class="block text-xl sm:text-2xl font-extrabold text-white mt-0.5">-94%</strong>
+              </div>
+              <div>
+                <span class="block text-[10px] font-bold uppercase tracking-wider text-slate-400">Pipeline Latency</span>
+                <strong id="wf-metric-latency" class="block text-xl sm:text-2xl font-mono font-extrabold text-lime-electric mt-0.5">1.4s</strong>
+              </div>
+            </div>
+
+            <button type="button" data-select-track="AI Workflow & Operations Automation"
+              class="select-track-btn px-6 py-3.5 rounded-xl bg-violet-brand hover:bg-violet-hover text-white font-bold text-xs sm:text-sm shadow-md shadow-violet-brand/25 transition-all flex items-center justify-center gap-2 shrink-0">
+              <span>Request This Automation Build</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6l6 6-6 6" /></svg>
+            </button>
+          </div>
+        </div>
+
+        <!-- TAB 3: VERTICAL POD EXPLORER -->
+        <div id="hub-panel-verticals" role="tabpanel" class="hub-tab-panel hidden grid lg:grid-cols-12 gap-8 items-center">
+          <div class="lg:col-span-6 space-y-5">
+            <div>
+              <span class="inline-block px-3 py-1 rounded-full bg-violet-soft text-violet-brand text-[11px] font-extrabold uppercase tracking-wider mb-2">8 Specialized Tracks</span>
+              <h3 class="text-2xl font-extrabold text-obsidian">Explore Dedicated Pod Specifications</h3>
+              <p class="text-xs sm:text-sm text-slatebody mt-1.5 leading-relaxed">Select any industry below to inspect standard specialist roles, U.S. timezone alignment, SLA targets, and compliance posture.</p>
+            </div>
+            <div id="vertical-pills" class="flex flex-wrap gap-2"></div>
+          </div>
+
+          <div class="lg:col-span-6 space-y-4">
+            <pre class="p-6 rounded-2xl bg-obsidian text-lime-electric font-mono text-xs leading-relaxed overflow-x-auto whitespace-pre-wrap shadow-inner"><span class="text-slate-400">// AMV Pod Deployment Blueprint</span>
+<span class="text-slate-400">const</span> podSpec = <span class="text-slate-400">{</span>
+  vertical:   <span id="code-vertical-name" class="text-white">'Healthcare RCM &amp; Medical Billing'</span>,
+  roles:      <span id="code-vertical-roles" class="text-white">'Billing specialist, AR follow-up, credentialing coordinator'</span>,
+  slaTarget:  <span id="code-vertical-sla" class="text-white">'98.4% clean-claim / same-day turnaround'</span>,
+  hours:      <span class="text-white">'U.S. EST / CST / PST aligned'</span>,
+  compliance: <span id="code-vertical-baa" class="text-white">'HIPAA BAA &amp; SOC 2 executed with delivery partner'</span>
+<span class="text-slate-400">};</span></pre>
+
+            <button id="bento-vertical-cta" type="button" data-select-track="Healthcare RCM & Medical Billing"
+              class="select-track-btn w-full py-3.5 px-6 rounded-xl bg-violet-brand hover:bg-violet-hover text-white font-bold text-sm shadow-md shadow-violet-brand/25 transition-all flex items-center justify-center gap-2">
+              <span>Scope This Pod For Me</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6l6 6-6 6" /></svg>
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- SECTION 5 — LIVE CMS / NLM NPI PROVIDER VERIFICATION DEMO (bg-coolgray) -->
+  <!-- ===================================================================== -->
+  <section id="npi-demo" class="py-16 lg:py-24 bg-coolgray border-y border-slate-200/70">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10">
+        <div class="max-w-2xl space-y-3">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-lime-electric text-obsidian text-[11px] font-extrabold uppercase tracking-wider">
+            <span class="w-2 h-2 rounded-full bg-obsidian animate-pulse"></span>
+            <span>Real-Time Open-Source Registry Feed</span>
+          </div>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-obsidian tracking-[-0.03em] leading-[1.12]">
+            Live CMS NPI Provider Verification &amp; Credentialing Lookup
+          </h2>
+          <p class="text-sm sm:text-base text-slatebody leading-relaxed">
+            Test our front-end Healthcare RCM verification pipeline in real time. Query the federal U.S. National Library of Medicine / CMS NPI Registry by organization name or 10-digit NPI to inspect active credentials and pre-fill your RCM pod request.
+          </p>
+        </div>
+
+        <div class="inline-flex items-center gap-2.5 px-4 py-2.5 rounded-2xl bg-white border border-slate-200/80 text-xs font-bold text-obsidian self-start lg:self-end shrink-0 shadow-sm">
+          <span id="npi-status-dot" class="w-2.5 h-2.5 rounded-full bg-emerald-500"></span>
+          <span id="npi-latency-label">CMS Registry Connected</span>
+        </div>
+      </div>
+
+      <!-- Interactive Search Console Card (White surface on coolgray section) -->
+      <div class="rounded-3xl bg-white p-6 sm:p-8 lg:p-10 border border-slate-200/80 shadow-sm space-y-6">
+        
+        <form id="npi-search-form" class="flex flex-col sm:flex-row gap-3">
+          <div class="relative flex-1">
+            <label for="npi-search-input" class="sr-only">Search U.S. Healthcare Organization or 10-Digit NPI</label>
+            <div class="pointer-events-none absolute inset-y-0 left-0 pl-4 flex items-center text-slate-400">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35m0 0A7.5 7.5 0 1010.5 18a7.5 7.5 0 006.15-3.35z" />
+              </svg>
+            </div>
+            <input type="text" id="npi-search-input" value="Lincare" placeholder="Enter U.S. organization name (e.g., Mayo Clinic, Lincare) or 10-digit NPI..."
+              class="w-full pl-11 pr-4 py-3.5 rounded-xl bg-coolgray border border-slate-200/80 focus:border-violet-brand focus:bg-white text-obsidian placeholder-slate-400 text-sm font-semibold focus:outline-none transition" />
+          </div>
+          <button type="submit" id="npi-search-btn"
+            class="px-6 py-3.5 rounded-xl bg-violet-brand hover:bg-violet-hover text-white font-bold text-sm shadow-md shadow-violet-brand/20 transition-all flex items-center justify-center gap-2 shrink-0">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+            </svg>
+            <span>Verify NPI</span>
+          </button>
+        </form>
+
+        <div class="flex flex-wrap items-center gap-2">
+          <span class="text-xs font-bold text-slatebody mr-1">Quick Vertical Samples:</span>
+          <button type="button" data-npi-sample="Mayo Clinic"
+            class="npi-sample-chip px-3 py-1.5 rounded-full bg-coolgray hover:bg-obsidian hover:text-lime-electric border border-slate-200 text-obsidian text-xs font-bold transition-colors">
+            Mayo Clinic
+          </button>
+          <button type="button" data-npi-sample="Lincare"
+            class="npi-sample-chip px-3 py-1.5 rounded-full bg-obsidian text-lime-electric border border-obsidian text-xs font-bold transition-colors">
+            Lincare DME
+          </button>
+          <button type="button" data-npi-sample="Eye Care Associates"
+            class="npi-sample-chip px-3 py-1.5 rounded-full bg-coolgray hover:bg-obsidian hover:text-lime-electric border border-slate-200 text-obsidian text-xs font-bold transition-colors">
+            Eye Care Associates
+          </button>
+          <button type="button" data-npi-sample="Anesthesia Partners"
+            class="npi-sample-chip px-3 py-1.5 rounded-full bg-coolgray hover:bg-obsidian hover:text-lime-electric border border-slate-200 text-obsidian text-xs font-bold transition-colors">
+            Anesthesia Partners
+          </button>
+        </div>
+
+        <div id="npi-results-wrapper" class="pt-2">
+          <div id="npi-loading-state" class="hidden grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+            <div class="rounded-2xl bg-coolgray p-5 border border-slate-200/80 space-y-3 animate-pulse">
+              <div class="h-4 w-24 bg-slate-200 rounded"></div>
+              <div class="h-5 w-3/4 bg-slate-200 rounded"></div>
+              <div class="h-3.5 w-1/2 bg-slate-200/70 rounded"></div>
+              <div class="h-9 w-full bg-slate-200/70 rounded-xl mt-4"></div>
+            </div>
+            <div class="rounded-2xl bg-coolgray p-5 border border-slate-200/80 space-y-3 animate-pulse">
+              <div class="h-4 w-24 bg-slate-200 rounded"></div>
+              <div class="h-5 w-3/4 bg-slate-200 rounded"></div>
+              <div class="h-3.5 w-1/2 bg-slate-200/70 rounded"></div>
+              <div class="h-9 w-full bg-slate-200/70 rounded-xl mt-4"></div>
+            </div>
+            <div class="hidden lg:block rounded-2xl bg-coolgray p-5 border border-slate-200/80 space-y-3 animate-pulse">
+              <div class="h-4 w-24 bg-slate-200 rounded"></div>
+              <div class="h-5 w-3/4 bg-slate-200 rounded"></div>
+              <div class="h-3.5 w-1/2 bg-slate-200/70 rounded"></div>
+              <div class="h-9 w-full bg-slate-200/70 rounded-xl mt-4"></div>
+            </div>
+          </div>
+
+          <div id="npi-message-state" class="hidden rounded-2xl bg-coolgray p-8 border border-slate-200/80 text-center space-y-2">
+            <p id="npi-message-title" class="text-base font-extrabold text-obsidian">No matching CMS registry records found</p>
+            <p id="npi-message-subtitle" class="text-xs text-slatebody max-w-md mx-auto">
+              Try searching another U.S. clinic name, DME supplier, or valid 10-digit National Provider Identifier.
+            </p>
+          </div>
+
+          <div id="npi-results-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+        </div>
+
+        <div class="pt-3 border-t border-slate-200/70 flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-[11px] text-slatebody">
+          <span>Data Source: U.S. National Library of Medicine (NLM) / CMS Clinical Tables NPI API (Open-Source Public Registry)</span>
+          <span class="font-mono text-obsidian font-semibold">GET /api/npi_org/v3/search</span>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- SECTION 6 — COMPLIANCE & GOVERNANCE (bg-white)                        -->
+  <!-- ===================================================================== -->
+  <section id="compliance" class="py-16 lg:py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+        <div class="max-w-2xl space-y-3">
+          <span class="inline-block px-3.5 py-1 rounded-full bg-violet-soft text-violet-brand text-xs font-extrabold uppercase tracking-wider">Compliance &amp; Governance</span>
+          <h2 class="text-3xl sm:text-4xl font-extrabold tracking-[-0.03em] leading-[1.12]">Built for regulated work</h2>
+          <p class="text-sm sm:text-base text-slatebody leading-relaxed">AMV operates as an independent advisory practice. Contracts and HIPAA BAAs are executed directly between your organization and the accredited delivery provider.</p>
+        </div>
+        <a href="#compliance-faq" class="inline-flex items-center gap-1.5 text-xs font-extrabold text-violet-brand hover:underline shrink-0">
+          <span>Read the compliance FAQ</span>
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6l6 6-6 6" /></svg>
+        </a>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+        <div class="rounded-2xl bg-coolgray border border-slate-200/80 p-6 space-y-2.5">
+          <span class="inline-flex w-8 h-8 rounded-xl bg-obsidian text-lime-electric items-center justify-center font-mono text-xs font-bold">01</span>
+          <h3 class="text-base font-extrabold text-obsidian">HIPAA BAA</h3>
+          <p class="text-xs text-slatebody leading-relaxed">Executed directly with the selected accredited RCM delivery provider upon introduction.</p>
+        </div>
+        <div class="rounded-2xl bg-coolgray border border-slate-200/80 p-6 space-y-2.5">
+          <span class="inline-flex w-8 h-8 rounded-xl bg-obsidian text-lime-electric font-mono text-xs font-bold items-center justify-center">02</span>
+          <h3 class="text-base font-extrabold text-obsidian">SOC 2 / ISO 27001</h3>
+          <p class="text-xs text-slatebody leading-relaxed">We match you exclusively with vetted delivery partners maintaining audited security controls.</p>
+        </div>
+        <div class="rounded-2xl bg-coolgray border border-slate-200/80 p-6 space-y-2.5">
+          <span class="inline-flex w-8 h-8 rounded-xl bg-obsidian text-lime-electric font-mono text-xs font-bold items-center justify-center">03</span>
+          <h3 class="text-base font-extrabold text-obsidian">HITRUST-Aligned</h3>
+          <p class="text-xs text-slatebody leading-relaxed">Infrastructure and role-based access policies tailored to DME, anesthesia, eye care, and clinics.</p>
+        </div>
+        <div class="rounded-2xl bg-coolgray border border-slate-200/80 p-6 space-y-2.5">
+          <span class="inline-flex w-8 h-8 rounded-xl bg-obsidian text-lime-electric font-mono text-xs font-bold items-center justify-center">04</span>
+          <h3 class="text-base font-extrabold text-obsidian">Verified Credentials</h3>
+          <p class="text-xs text-slatebody leading-relaxed">Validate any U.S. healthcare organization in the live CMS NPI registry above before you engage.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- SECTION 7 — FAQ ACCORDION (bg-coolgray)                               -->
+  <!-- ===================================================================== -->
+  <section id="faq" class="py-16 lg:py-24 bg-coolgray border-t border-slate-200/70">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center space-y-3 mb-12">
+        <span class="inline-block px-3.5 py-1 rounded-full bg-violet-soft text-violet-brand text-xs font-extrabold uppercase tracking-wider">
+          FAQ &amp; Governance
+        </span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-obsidian tracking-[-0.03em]">
+          Common Questions
+        </h2>
+      </div>
+
+      <div class="space-y-3.5">
+        <details open class="group rounded-2xl bg-white border border-slate-200/80 p-6 shadow-sm">
+          <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-extrabold text-obsidian text-base">
+            <span>How does AMV Premium Partners work?</span>
+            <span class="w-7 h-7 rounded-full bg-coolgray flex items-center justify-center text-obsidian group-open:rotate-45 transition-transform shrink-0">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16m8-8H4" />
+              </svg>
+            </span>
+          </summary>
+          <p class="mt-3 text-sm text-slatebody leading-relaxed">
+            AMV Premium Partners operates as an independent client-side operations advisory and AI engineering practice. We audit your daily bottlenecks, architect custom AI workflow automations (Make.com, n8n, Google Apps Script, HubSpot), and match you with vetted offshore delivery pods aligned to your U.S. operating hours and software stack.
+          </p>
+        </details>
+
+        <details id="compliance-faq" class="group rounded-2xl bg-white border border-slate-200/80 p-6 shadow-sm">
+          <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-extrabold text-obsidian text-base">
+            <span>How are HIPAA Business Associate Agreements (BAAs) &amp; compliance structured?</span>
+            <span class="w-7 h-7 rounded-full bg-coolgray flex items-center justify-center text-obsidian group-open:rotate-45 transition-transform shrink-0">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16m8-8H4" />
+              </svg>
+            </span>
+          </summary>
+          <p class="mt-3 text-sm text-slatebody leading-relaxed">
+            For healthcare engagements (DME/HME, anesthesia, eye care, and multi-specialty clinics), we strictly match your practice with accredited RCM delivery organizations maintaining HIPAA, SOC 2, ISO 27001, and HITRUST-aligned infrastructure. Upon introduction, your formal Master Services Agreement (MSA) and HIPAA BAA are executed directly between your organization and the selected accredited delivery provider.
+          </p>
+        </details>
+
+        <details class="group rounded-2xl bg-white border border-slate-200/80 p-6 shadow-sm">
+          <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-extrabold text-obsidian text-base">
+            <span>How are AI workflow automation builds deployed?</span>
+            <span class="w-7 h-7 rounded-full bg-coolgray flex items-center justify-center text-obsidian group-open:rotate-45 transition-transform shrink-0">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16m8-8H4" />
+              </svg>
+            </span>
+          </summary>
+          <p class="mt-3 text-sm text-slatebody leading-relaxed">
+            All custom AI and workflow automations are built directly inside your own cloud accounts (Make.com, n8n, Google Workspace / Apps Script, HubSpot, or GoHighLevel) so your organization retains 100% ownership of the code, webhooks, and data pipelines without ongoing SaaS lock-in.
+          </p>
+        </details>
+
+        <details class="group rounded-2xl bg-white border border-slate-200/80 p-6 shadow-sm">
+          <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-extrabold text-obsidian text-base">
+            <span>What is the typical timeline from discovery call to launch?</span>
+            <span class="w-7 h-7 rounded-full bg-coolgray flex items-center justify-center text-obsidian group-open:rotate-45 transition-transform shrink-0">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16m8-8H4" />
+              </svg>
+            </span>
+          </summary>
+          <p class="mt-3 text-sm text-slatebody leading-relaxed">
+            Custom AI workflow automation builds typically launch within 7 to 14 business days. Dedicated offshore pods (1–5+ FTEs) generally complete candidate shortlisting, SOP alignment, and system credentialing within 2 to 3 weeks.
+          </p>
+        </details>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- FOOTER (bg-white)                                                     -->
+  <!-- ===================================================================== -->
+  <footer class="bg-white border-t border-slate-200/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+      <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-6 pb-8 border-b border-slate-200/70">
+        
+        <a href="#" class="flex items-center gap-3 group" aria-label="AMV Premium Partners Home">
+          <svg class="w-14 h-10 shrink-0 transition-transform duration-200 group-hover:scale-[1.03]" viewBox="0 0 120 84" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <polygon points="22,68 42,26 56,56 46,68 38,48 31,68" fill="#18181B" />
+            <polygon points="62,16 74,16 74,44 82,36 88,43 68,64 62,56" fill="#18181B" />
+            <polygon points="10,68 34,16 46,16 62,52 74,16 86,16 64,68 52,68 40,38 28,68" fill="#7B52FF" />
+            <rect x="24" y="46" width="32" height="9" fill="#7B52FF" />
+            <polygon points="60,54 71,44 80,62 96,35 88,28 110,20 109,44 102,38 82,74 72,74" fill="#B8FF1A" />
+          </svg>
+          <div class="leading-none">
+            <span class="block text-xl font-extrabold tracking-tight text-[#18181B]">AMV</span>
+            <span class="block text-[9px] font-bold tracking-[0.2em] uppercase text-[#2A1F4D] mt-1">PREMIUM PARTNERS</span>
+          </div>
+        </a>
+
+        <div class="flex flex-wrap items-center gap-6 text-sm font-semibold text-slatebody">
+          <a href="#benefits" class="hover:text-obsidian transition-colors">Benefits</a>
+          <a href="#services" class="hover:text-obsidian transition-colors">Services</a>
+          <a href="#calculator" class="hover:text-obsidian transition-colors">Calculator</a>
+          <a href="#npi-demo" class="hover:text-obsidian transition-colors">Live NPI Demo</a>
+          <a href="#compliance" class="hover:text-obsidian transition-colors">Compliance</a>
+          <a href="#faq" class="hover:text-obsidian transition-colors">FAQ</a>
+          <a href="https://calendly.com/angelitomvirrey/30min" target="_blank" rel="noopener noreferrer"
+            class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-obsidian hover:bg-violet-brand text-white text-xs font-bold transition-colors">
+            <span>Book Strategy Call</span>
+            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6l6 6-6 6" />
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="pt-8 flex flex-col lg:flex-row items-start justify-between gap-6 text-xs text-slatebody leading-relaxed">
+        <p class="shrink-0 font-semibold text-obsidian">
+          © 2026 AMV Premium Partners. All rights reserved.
+        </p>
+        <p class="max-w-3xl lg:text-right">
+          <strong class="text-obsidian">Independent Client-Side Advisory &amp; BAA Disclosure:</strong> AMV Premium Partners operates as an independent client-side advisory practice, AI automation consultancy, and vendor-matching partner. For healthcare engagements, formal HIPAA Business Associate Agreements (BAAs) are executed directly between the client and the selected accredited RCM delivery organization upon introduction.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================================================================== -->
+  <!-- UNIFIED INTERACTIVE JAVASCRIPT ARCHITECTURE                           -->
+  <!-- ===================================================================== -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      // -------------------------------------------------------------------
+      // Shared Data & Helpers
+      // -------------------------------------------------------------------
+      const TRACKS = [
+        {
+          v: 'Healthcare RCM & Medical Billing',
+          tag: 'Healthcare',
+          roles: 'Billing specialist, AR follow-up, credentialing coordinator',
+          sla: '98.4% clean-claim / same-day turnaround',
+          baa: 'HIPAA BAA & SOC 2 executed with delivery partner',
+          d: 'Claims, denials, prior auth, and credentialing for DME, anesthesia, eye care, and clinics.'
+        },
+        {
+          v: 'AI Workflow & Operations Automation',
+          tag: 'Automation',
+          roles: 'Automation engineer, ops analyst',
+          sla: '7–14 day build sprint / 99.9% webhook uptime',
+          baa: 'Deployed inside client-owned cloud accounts',
+          d: 'Custom Make.com, n8n, Apps Script, HubSpot, and GoHighLevel workflows you fully own.'
+        },
+        {
+          v: 'Real Estate & Property Management',
+          tag: 'Real Estate',
+          roles: 'Leasing coordinator, transaction manager, ISA',
+          sla: '< 5 min inbound lead speed-to-contact',
+          baa: 'Standard NDA & role-based CRM permissions',
+          d: 'Lead follow-up, MLS listings, tenant requests, and transaction coordination.'
+        },
+        {
+          v: 'E-Commerce & Retail CX',
+          tag: 'E-Commerce',
+          roles: 'Support agent, order ops, catalog specialist',
+          sla: '< 15 min ticket response / 97%+ CSAT',
+          baa: 'PCI-aware support workflows & encrypted access',
+          d: 'Omnichannel support tickets, returns, order tracking, and catalog upkeep.'
+        },
+        {
+          v: 'B2B Sales Development SDR/BDR',
+          tag: 'Outbound',
+          roles: 'SDR, BDR, list researcher',
+          sla: '100% ICP-verified outbound & CRM hygiene',
+          baa: 'Standard NDA & SOC 2 compliant workstation',
+          d: 'Account prospecting, outbound sequences, CRM enrichment, and appointment setting.'
+        },
+        {
+          v: 'Legal & Insurance Back-Office',
+          tag: 'Legal & Risk',
+          roles: 'Intake specialist, paralegal assistant, claims processor',
+          sla: 'Same-day client intake & policy indexing',
+          baa: 'Strict confidentiality NDA & encrypted DMS access',
+          d: 'Client intake, document indexing, policy servicing, and claims administration.'
+        },
+        {
+          v: 'Bookkeeping & Finance Admin',
+          tag: 'Finance',
+          roles: 'Bookkeeper, AP/AR clerk, payroll admin',
+          sla: 'T+3 business day monthly close readiness',
+          baa: 'Dual-control approval & audit-trail logging',
+          d: 'Account reconciliations, invoicing, AP/AR follow-up, and month-end close support.'
+        },
+        {
+          v: 'Home Services & Construction Dispatch',
+          tag: 'Field Ops',
+          roles: 'Dispatcher, scheduler, estimator assistant',
+          sla: '24/7 or extended U.S. dispatch coverage',
+          baa: 'Standard NDA & ServiceTitan / Housecall Pro access',
+          d: 'Inbound call handling, technician dispatch, estimate follow-ups, and scheduling.'
+        }
+      ];
+
+      const WORKFLOWS = {
+        eligibility: {
+          hours: '18.5 hrs/wk',
+          error: '-94%',
+          latency: '1.4s',
+          nodes: [
+            { step: '01 • Trigger', tool: 'EHR / Intake Webhook', title: 'New Patient & Order Intake', desc: 'Captures payer ID, CPT/HCPCS codes, and ordering NPI upon scheduling.' },
+            { step: '02 • AI Processing', tool: 'n8n + CMS Registry API', title: 'NPI & Payer Rule Check', desc: 'Validates provider taxonomy and payer prior-auth medical necessity criteria.' },
+            { step: '03 • Validation', tool: 'Apps Script Guardrail', title: 'Missing Doc Flagging', desc: 'Routes incomplete clinical notes to pod specialist queue before claim creation.' },
+            { step: '04 • CRM / EHR Sync', tool: 'Billing Queue & Slack', title: 'Clean Claim Ready', desc: 'Writes verified auth status back to EHR and notifies RCM pod lead.' }
+          ]
+        },
+        speedtolead: {
+          hours: '14.0 hrs/wk',
+          error: '-91%',
+          latency: '0.9s',
+          nodes: [
+            { step: '01 • Trigger', tool: 'Inbound Call / Web Form', title: 'Missed Call or Form Lead', desc: 'Fires instantly when a U.S. prospect submits an inquiry or misses front-desk ring.' },
+            { step: '02 • AI Processing', tool: 'Make.com + LLM Triage', title: 'Intent & Urgency Scoring', desc: 'Classifies service type, location zip code, and booking readiness in milliseconds.' },
+            { step: '03 • Validation', tool: 'Calendar Availability API', title: 'Live Slot Matching', desc: 'Checks rep or technician territory rules and open Calendly / dispatch windows.' },
+            { step: '04 • CRM / EHR Sync', tool: 'HubSpot / GoHighLevel', title: 'Instant SMS + CRM Deal', desc: 'Sends personalized booking link via SMS and logs enriched deal in CRM.' }
+          ]
+        },
+        enrichment: {
+          hours: '22.0 hrs/wk',
+          error: '-96%',
+          latency: '1.8s',
+          nodes: [
+            { step: '01 • Trigger', tool: 'Google Sheets / Webhook', title: 'Raw Target Account List', desc: 'Ingests company domains or LinkedIn prospect rows from outbound research.' },
+            { step: '02 • AI Processing', tool: 'Apps Script + Public APIs', title: 'Firmographic & Tech Scrape', desc: 'Appends headcount, specialty/NPI, tech stack, and verified decision-maker role.' },
+            { step: '03 • Validation', tool: 'ICP Fit Filter', title: 'Deduplication & Scoring', desc: 'Filters out existing CRM accounts and scores high-intent prospects Tier A.' },
+            { step: '04 • CRM / EHR Sync', tool: 'HubSpot + SDR Queue', title: 'Sequence Enrollment', desc: 'Pushes enriched records directly to B2B SDR pod outbound cadences.' }
+          ]
+        },
+        reconciliation: {
+          hours: '16.5 hrs/wk',
+          error: '-98%',
+          latency: '1.2s',
+          nodes: [
+            { step: '01 • Trigger', tool: 'Email / Vendor Portal', title: 'PDF Invoice & Remit Arrival', desc: 'Watches AP/AR inbox and remittance folders for incoming billing statements.' },
+            { step: '02 • AI Processing', tool: 'n8n + OCR Extraction', title: 'Line-Item Parsing', desc: 'Extracts vendor, PO number, CPT/SKU amounts, and due dates into structured JSON.' },
+            { step: '03 • Validation', tool: 'Three-Way Match Check', title: 'Variance Detection', desc: 'Cross-checks extracted totals against approved POs and flags discrepancies.' },
+            { step: '04 • CRM / EHR Sync', tool: 'QuickBooks / Xero + Slack', title: 'Ledger Draft & Approval', desc: 'Creates categorized bill draft in accounting software and pings finance lead.' }
+          ]
+        }
+      };
+
+      const escapeHtml = (str) => !str ? '' : String(str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#039;');
+
+      const fmtCurrency = (n) => '$' + Math.round(n).toLocaleString('en-US');
+
+      // -------------------------------------------------------------------
+      // 1. Mobile Navigation & Scrollspy
+      // -------------------------------------------------------------------
+      const mobileToggle = document.getElementById('mobile-menu-toggle');
+      const mobileMenu = document.getElementById('mobile-menu');
+      if (mobileToggle && mobileMenu) {
+        mobileToggle.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+        mobileMenu.querySelectorAll('a').forEach((link) => {
+          link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+        });
+      }
+
+      const navLinks = [...document.querySelectorAll('header nav a[href^="#"]')];
+      const sectionSpy = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            navLinks.forEach((a) => {
+              const active = a.getAttribute('href') === '#' + entry.target.id;
+              a.classList.toggle('text-violet-brand', active);
+              a.classList.toggle('text-slatebody', !active);
+            });
+          }
+        });
+      }, { rootMargin: '-35% 0px -55% 0px' });
+      navLinks.forEach((a) => {
+        const targetSection = document.querySelector(a.getAttribute('href'));
+        if (targetSection) sectionSpy.observe(targetSection);
+      });
+
+      // -------------------------------------------------------------------
+      // 2. Hero Form Elements, Validation, Storage & Pre-Fill Helper
+      // -------------------------------------------------------------------
+      const heroForm = document.getElementById('hero-lead-form');
+      const heroError = document.getElementById('hero-form-error');
+      const heroSubmitBtn = document.getElementById('hero-submit-btn');
+      const heroSubmitLabel = document.getElementById('hero-submit-label');
+      const heroSubmitSpinner = document.getElementById('hero-submit-spinner');
+      const heroConfirmState = document.getElementById('hero-confirmation-state');
+      const confirmFirstName = document.getElementById('confirm-first-name');
+      const confirmCompanyName = document.getElementById('confirm-company-name');
+      const confirmServiceTrack = document.getElementById('confirm-service-track');
+      const heroJsonOutput = document.getElementById('hero-json-output');
+      const copyPayloadBtn = document.getElementById('copy-payload-btn');
+      const heroResetBtn = document.getElementById('hero-reset-btn');
+      const heroServiceSelect = document.getElementById('heroServiceTrack');
+      const heroScopeSelect = document.getElementById('heroScopeSize');
+      const heroFormCard = document.getElementById('hero-form-card');
+
+      // Optional Webhook URL (Make.com / n8n / HubSpot / Google Apps Script)
+      const WEBHOOK_URL = '';
+      let currentLeadPayload = null;
+
+      const clearNpiBadge = () => {
+        const npiHidden = document.getElementById('heroVerifiedNpi');
+        const npiPill = document.getElementById('hero-verified-npi-pill');
+        if (npiHidden) npiHidden.value = '';
+        if (npiPill) {
+          npiPill.classList.add('hidden');
+          npiPill.classList.remove('flex');
+        }
+      };
+
+      const prefillHeroForm = ({ trackName = null, scopeValue = null, companyLabel = null, npiNumber = null } = {}) => {
+        if (heroConfirmState && !heroConfirmState.classList.contains('hidden')) {
+          heroConfirmState.classList.add('hidden');
+          heroForm.classList.remove('hidden');
+        }
+        if (heroServiceSelect && trackName) heroServiceSelect.value = trackName;
+        if (heroScopeSelect && scopeValue) heroScopeSelect.value = scopeValue;
+        if (companyLabel) {
+          const companyInput = document.getElementById('heroCompanyName');
+          if (companyInput) companyInput.value = companyLabel;
+        }
+        if (npiNumber) {
+          const npiHidden = document.getElementById('heroVerifiedNpi');
+          const npiPill = document.getElementById('hero-verified-npi-pill');
+          const npiCode = document.getElementById('hero-verified-npi-code');
+          if (npiHidden) npiHidden.value = npiNumber;
+          if (npiCode) npiCode.textContent = npiNumber;
+          if (npiPill) {
+            npiPill.classList.remove('hidden');
+            npiPill.classList.add('flex');
+          }
+        }
+        if (heroFormCard) {
+          heroFormCard.classList.add('ring-4', 'ring-lime-electric');
+          heroFormCard.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          setTimeout(() => heroFormCard.classList.remove('ring-4', 'ring-lime-electric'), 1600);
+          const nameInput = document.getElementById('heroFullName');
+          if (nameInput) setTimeout(() => nameInput.focus(), 450);
+        }
+      };
+
+      if (heroForm) {
+        heroForm.addEventListener('submit', async (e) => {
+          e.preventDefault();
+          const fullName = document.getElementById('heroFullName').value.trim();
+          const workEmail = document.getElementById('heroWorkEmail').value.trim();
+          const companyName = document.getElementById('heroCompanyName').value.trim();
+          const serviceTrack = heroServiceSelect.value;
+          const scopeSize = heroScopeSelect.value;
+          const verifiedNpi = (document.getElementById('heroVerifiedNpi')?.value || '').trim();
+          const isValidEmail = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(workEmail);
+
+          if (!fullName || !workEmail || !isValidEmail || !companyName) {
+            heroError.classList.remove('hidden');
+            return;
+          }
+
+          heroError.classList.add('hidden');
+          heroSubmitBtn.disabled = true;
+          heroSubmitLabel.textContent = 'Matching Advisory Track...';
+          heroSubmitSpinner.classList.remove('hidden');
+
+          currentLeadPayload = {
+            source: 'AMV Premium Partners Landing Page',
+            timestamp: new Date().toISOString(),
+            lead: {
+              full_name: fullName,
+              work_email: workEmail,
+              company_name: companyName,
+              verified_cms_npi: verifiedNpi || null,
+              primary_service_track: serviceTrack,
+              team_or_scope_size: scopeSize
+            }
+          };
+
+          try {
+            const existing = JSON.parse(localStorage.getItem('amv_premium_partners_leads') || '[]');
+            existing.push(currentLeadPayload);
+            localStorage.setItem('amv_premium_partners_leads', JSON.stringify(existing));
+          } catch (storageErr) {
+            console.warn('localStorage unavailable:', storageErr);
+          }
+
+          if (WEBHOOK_URL) {
+            try {
+              await fetch(WEBHOOK_URL, {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify(currentLeadPayload)
+              });
+            } catch (webhookErr) {
+              console.warn('Webhook request skipped:', webhookErr);
+            }
+          }
+
+          setTimeout(() => {
+            heroSubmitBtn.disabled = false;
+            heroSubmitLabel.textContent = 'Request Advisory Match';
+            heroSubmitSpinner.classList.add('hidden');
+            confirmFirstName.textContent = fullName.split(' ')[0] || fullName;
+            confirmCompanyName.textContent = companyName;
+            confirmServiceTrack.textContent = serviceTrack;
+            heroJsonOutput.textContent = JSON.stringify(currentLeadPayload, null, 2);
+            heroForm.classList.add('hidden');
+            heroConfirmState.classList.remove('hidden');
+          }, 350);
+        });
+      }
+
+      if (copyPayloadBtn) {
+        copyPayloadBtn.addEventListener('click', () => {
+          if (!currentLeadPayload) return;
+          const tempArea = document.createElement('textarea');
+          tempArea.value = JSON.stringify(currentLeadPayload, null, 2);
+          document.body.appendChild(tempArea);
+          tempArea.select();
+          try {
+            document.execCommand('copy');
+            copyPayloadBtn.textContent = 'Copied';
+            setTimeout(() => { copyPayloadBtn.textContent = 'Copy Payload'; }, 2000);
+          } catch (err) {
+            console.warn('Copy failed:', err);
+          }
+          document.body.removeChild(tempArea);
+        });
+      }
+
+      if (heroResetBtn) {
+        heroResetBtn.addEventListener('click', () => {
+          heroForm.reset();
+          clearNpiBadge();
+          heroConfirmState.classList.add('hidden');
+          heroForm.classList.remove('hidden');
+        });
+      }
+
+      const heroClearNpiBtn = document.getElementById('hero-clear-npi-btn');
+      if (heroClearNpiBtn) heroClearNpiBtn.addEventListener('click', clearNpiBadge);
+
+      // -------------------------------------------------------------------
+      // 3. Render Services Grid & Interactive Hub Tabs
+      // -------------------------------------------------------------------
+      const servicesGrid = document.getElementById('services-grid');
+      if (servicesGrid) {
+        servicesGrid.innerHTML = TRACKS.map((t) => `
+          <div class="rounded-2xl bg-white border border-slate-200/80 p-6 flex flex-col justify-between gap-5 hover:shadow-md hover:border-violet-brand/40 transition-all">
+            <div class="space-y-2.5">
+              <span class="inline-block px-2.5 py-1 rounded-lg bg-coolgray text-obsidian text-[10px] font-extrabold uppercase tracking-wider">${escapeHtml(t.tag)}</span>
+              <h3 class="text-base font-extrabold text-obsidian leading-snug">${escapeHtml(t.v)}</h3>
+              <p class="text-xs text-slatebody leading-relaxed">${escapeHtml(t.d)}</p>
+            </div>
+            <button type="button" data-select-track="${escapeHtml(t.v)}"
+              class="select-track-btn w-full py-2.5 px-4 rounded-xl bg-obsidian hover:bg-violet-brand text-white text-xs font-bold transition-colors">
+              Select this track
+            </button>
+          </div>
+        `).join('');
+      }
+
+      const hubTabBtns = document.querySelectorAll('.hub-tab-btn');
+      const hubTabPanels = document.querySelectorAll('.hub-tab-panel');
+      hubTabBtns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const target = btn.getAttribute('data-hub-tab');
+          hubTabBtns.forEach((b) => {
+            const isActive = b === btn;
+            b.setAttribute('aria-selected', isActive ? 'true' : 'false');
+            b.classList.toggle('bg-obsidian', isActive);
+            b.classList.toggle('text-lime-electric', isActive);
+            b.classList.toggle('shadow-sm', isActive);
+            b.classList.toggle('text-slatebody', !isActive);
+          });
+          hubTabPanels.forEach((panel) => {
+            panel.classList.toggle('hidden', panel.id !== `hub-panel-${target}`);
+          });
+        });
+      });
+
+      // -------------------------------------------------------------------
+      // 4. Tab 1: Savings & FTE Calculator
+      // -------------------------------------------------------------------
+      const verticalSelect = document.getElementById('bento-vertical-select');
+      const fteSlider = document.getElementById('bento-fte-slider');
+      const aiToggle = document.getElementById('bento-ai-toggle');
+      const fteBadge = document.getElementById('calc-fte-badge');
+      const lockPodBtn = document.getElementById('lock-pod-estimate-btn');
+
+      const updateSavingsCalculator = () => {
+        if (!verticalSelect || !fteSlider || !aiToggle) return;
+        const opt = verticalSelect.options[verticalSelect.selectedIndex];
+        const usSalary = Number(opt.dataset.us);
+        const podSalary = Number(opt.dataset.pod);
+        const fteCount = Number(fteSlider.value);
+
+        const usAnnual = usSalary * fteCount;
+        const podAnnual = podSalary * fteCount;
+        const directSavings = usAnnual - podAnnual;
+        const aiEfficiencyGain = aiToggle.checked ? Math.round(usSalary * 0.175 * fteCount) : 0;
+        const totalSavings = directSavings + aiEfficiencyGain;
+        const monthlySavings = Math.round(totalSavings / 12);
+        const reductionPct = Math.round((totalSavings / usAnnual) * 100);
+        const podBarPct = Math.max(18, Math.min(100, Math.round((podAnnual / usAnnual) * 100)));
+
+        if (fteBadge) fteBadge.textContent = `${fteCount} ${fteCount === 1 ? 'FTE' : 'FTEs'}`;
+        document.getElementById('bento-savings-total').textContent = fmtCurrency(totalSavings);
+        document.getElementById('calc-direct').textContent = fmtCurrency(directSavings);
+        document.getElementById('calc-ai').textContent = fmtCurrency(aiEfficiencyGain);
+        document.getElementById('calc-pct').textContent = `${reductionPct}%`;
+        document.getElementById('calc-monthly').textContent = `${fmtCurrency(monthlySavings)}/mo`;
+        document.getElementById('calc-us-total').textContent = `${fmtCurrency(usAnnual)}/yr`;
+        document.getElementById('calc-pod-total').textContent = `${fmtCurrency(podAnnual)}/yr`;
+        document.getElementById('calc-pod-bar').style.width = `${podBarPct}%`;
+      };
+
+      [verticalSelect, fteSlider, aiToggle].forEach((el) => {
+        if (el) {
+          el.addEventListener('input', updateSavingsCalculator);
+          el.addEventListener('change', updateSavingsCalculator);
+        }
+      });
+      updateSavingsCalculator();
+
+      if (lockPodBtn) {
+        lockPodBtn.addEventListener('click', () => {
+          const n = fteSlider ? Number(fteSlider.value) : 3;
+          const scopeBucket = n <= 2 ? '1-2 FTEs' : (n <= 5 ? '3-5 FTEs' : '6+ FTEs');
+          prefillHeroForm({
+            trackName: verticalSelect ? verticalSelect.value : 'Healthcare RCM & Medical Billing',
+            scopeValue: scopeBucket
+          });
+        });
+      }
+
+      // -------------------------------------------------------------------
+      // 5. Tab 2: AI Workflow Simulator
+      // -------------------------------------------------------------------
+      let activeWfKey = 'eligibility';
+      let simTimer = null;
+      const wfNodesGrid = document.getElementById('wf-nodes-grid');
+      const wfSelectBtns = document.querySelectorAll('.wf-select-btn');
+      const runWfSimBtn = document.getElementById('run-wf-sim-btn');
+      const runWfSimLabel = document.getElementById('run-wf-sim-label');
+
+      const renderWorkflowNodes = (wfKey, activeStepIndex = -1) => {
+        const wf = WORKFLOWS[wfKey] || WORKFLOWS.eligibility;
+        if (!wfNodesGrid) return;
+        document.getElementById('wf-metric-hours').textContent = wf.hours;
+        document.getElementById('wf-metric-error').textContent = wf.error;
+        document.getElementById('wf-metric-latency').textContent = wf.latency;
+
+        wfNodesGrid.innerHTML = wf.nodes.map((node, idx) => {
+          const isHighlighted = idx === activeStepIndex;
+          const isCompleted = activeStepIndex > idx;
+          const borderClass = isHighlighted
+            ? 'border-violet-brand ring-2 ring-violet-brand/30 bg-white'
+            : (isCompleted ? 'border-emerald-400 bg-white' : 'border-slate-200/80 bg-white');
+          const badgeClass = isHighlighted
+            ? 'bg-violet-brand text-white'
+            : (isCompleted ? 'bg-lime-electric text-obsidian' : 'bg-coolgray text-obsidian');
+
+          return `
+            <div class="rounded-2xl p-5 border ${borderClass} transition-all duration-200 flex flex-col justify-between gap-3 shadow-sm">
+              <div class="space-y-2.5">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="px-2.5 py-1 rounded-lg ${badgeClass} font-mono text-[10px] font-bold uppercase tracking-wider transition-colors">
+                    ${escapeHtml(node.step)}
+                  </span>
+                  <span class="text-[10px] font-mono font-semibold text-slatebody">${escapeHtml(node.tool)}</span>
+                </div>
+                <h4 class="text-sm font-extrabold text-obsidian leading-snug">${escapeHtml(node.title)}</h4>
+                <p class="text-xs text-slatebody leading-relaxed">${escapeHtml(node.desc)}</p>
+              </div>
+              <div class="pt-2 border-t border-slate-100 flex items-center justify-between text-[11px] font-bold">
+                <span class="${isHighlighted ? 'text-violet-brand' : (isCompleted ? 'text-emerald-600' : 'text-slate-400')}">
+                  ${isHighlighted ? 'Executing Node...' : (isCompleted ? 'Verified & Synced' : 'Ready')}
+                </span>
+                <span class="font-mono text-slate-400">0${idx + 1}/04</span>
+              </div>
+            </div>
+          `;
+        }).join('');
+      };
+
+      wfSelectBtns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          if (simTimer) { clearInterval(simTimer); simTimer = null; }
+          if (runWfSimLabel) runWfSimLabel.textContent = 'Run Live Simulation';
+          wfSelectBtns.forEach((b) => {
+            b.classList.remove('bg-obsidian', 'text-lime-electric');
+            b.classList.add('bg-white', 'border', 'border-slate-200', 'text-obsidian');
+          });
+          btn.classList.add('bg-obsidian', 'text-lime-electric');
+          btn.classList.remove('bg-white', 'border', 'border-slate-200', 'text-obsidian');
+          activeWfKey = btn.getAttribute('data-wf-id') || 'eligibility';
+          renderWorkflowNodes(activeWfKey, -1);
+        });
+      });
+
+      if (runWfSimBtn) {
+        runWfSimBtn.addEventListener('click', () => {
+          if (simTimer) { clearInterval(simTimer); simTimer = null; }
+          let step = 0;
+          if (runWfSimLabel) runWfSimLabel.textContent = 'Simulating Pipeline...';
+          renderWorkflowNodes(activeWfKey, step);
+          simTimer = setInterval(() => {
+            step += 1;
+            if (step <= 4) {
+              renderWorkflowNodes(activeWfKey, step);
+            } else {
+              clearInterval(simTimer);
+              simTimer = null;
+              if (runWfSimLabel) runWfSimLabel.textContent = 'Simulation Complete • Run Again';
+            }
+          }, 480);
+        });
+      }
+      renderWorkflowNodes(activeWfKey, -1);
+
+      // -------------------------------------------------------------------
+      // 6. Tab 3: Vertical Pod Explorer & All ".select-track-btn" Triggers
+      // -------------------------------------------------------------------
+      const verticalPillsContainer = document.getElementById('vertical-pills');
+      if (verticalPillsContainer) {
+        verticalPillsContainer.innerHTML = TRACKS.map((t, i) => `
+          <button type="button" data-v-idx="${i}"
+            class="v-pill px-3.5 py-2 rounded-xl text-xs font-extrabold transition-colors ${i === 0 ? 'active bg-obsidian text-lime-electric' : 'bg-white border border-slate-200 text-obsidian hover:border-violet-brand'}">
+            ${escapeHtml(t.v.split(' & ')[0].replace('B2B Sales Development SDR/BDR', 'B2B SDR/BDR'))}
+          </button>
+        `).join('');
+      }
+
+      document.querySelectorAll('.v-pill').forEach((pill) => {
+        pill.addEventListener('click', () => {
+          document.querySelectorAll('.v-pill').forEach((b) => {
+            b.classList.remove('active', 'bg-obsidian', 'text-lime-electric');
+            b.classList.add('bg-white', 'border', 'border-slate-200', 'text-obsidian');
+          });
+          pill.classList.add('active', 'bg-obsidian', 'text-lime-electric');
+          pill.classList.remove('bg-white', 'border', 'border-slate-200', 'text-obsidian');
+
+          const track = TRACKS[Number(pill.dataset.vIdx)] || TRACKS[0];
+          document.getElementById('code-vertical-name').textContent = `'${track.v}'`;
+          document.getElementById('code-vertical-roles').textContent = `'${track.roles}'`;
+          document.getElementById('code-vertical-sla').textContent = `'${track.sla}'`;
+          document.getElementById('code-vertical-baa').textContent = `'${track.baa}'`;
+          document.getElementById('bento-vertical-cta').dataset.selectTrack = track.v;
+
+          if (verticalSelect) {
+            const matchIdx = [...verticalSelect.options].findIndex((o) => o.value === track.v);
+            if (matchIdx > -1) {
+              verticalSelect.selectedIndex = matchIdx;
+              updateSavingsCalculator();
+            }
+          }
+        });
+      });
+
+      document.querySelectorAll('.select-track-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          prefillHeroForm({ trackName: btn.dataset.selectTrack });
+        });
+      });
+
+      // -------------------------------------------------------------------
+      // 7. Live CMS / NLM NPI Provider Verification Lookup
+      // -------------------------------------------------------------------
+      const npiSearchForm = document.getElementById('npi-search-form');
+      const npiSearchInput = document.getElementById('npi-search-input');
+      const npiLatencyLabel = document.getElementById('npi-latency-label');
+      const npiStatusDot = document.getElementById('npi-status-dot');
+      const npiLoadingState = document.getElementById('npi-loading-state');
+      const npiMessageState = document.getElementById('npi-message-state');
+      const npiMessageTitle = document.getElementById('npi-message-title');
+      const npiMessageSubtitle = document.getElementById('npi-message-subtitle');
+      const npiResultsGrid = document.getElementById('npi-results-grid');
+      const npiSampleChips = document.querySelectorAll('.npi-sample-chip');
+
+      const fetchNpiRecords = async (rawQuery) => {
+        const query = (rawQuery || '').trim();
+        if (!query || !npiResultsGrid) return;
+
+        npiResultsGrid.innerHTML = '';
+        npiMessageState.classList.add('hidden');
+        npiLoadingState.classList.remove('hidden');
+        if (npiLatencyLabel) npiLatencyLabel.textContent = 'Querying CMS Registry...';
+
+        const startTime = performance.now();
+        const endpoint = `https://clinicaltables.nlm.nih.gov/api/npi_org/v3/search?terms=${encodeURIComponent(query)}&maxList=6&ef=NPI,name.full,addr_practice.full,provider_type`;
+
+        try {
+          const response = await fetch(endpoint);
+          if (!response.ok) throw new Error(`HTTP ${response.status}`);
+          const data = await response.json();
+          const elapsedMs = Math.max(12, Math.round(performance.now() - startTime));
+
+          if (npiStatusDot) {
+            npiStatusDot.classList.remove('bg-rose-500');
+            npiStatusDot.classList.add('bg-emerald-500');
+          }
+          if (npiLatencyLabel) npiLatencyLabel.textContent = `CMS Registry Connected • ${elapsedMs}ms`;
+          npiLoadingState.classList.add('hidden');
+
+          const extra = data && data[2] ? data[2] : {};
+          const npis = extra['NPI'] || (data && data[1]) || [];
+          const names = extra['name.full'] || [];
+          const addresses = extra['addr_practice.full'] || [];
+          const types = extra['provider_type'] || [];
+
+          if (!npis.length) {
+            npiMessageTitle.textContent = `No matching CMS registry records for "${query}"`;
+            npiMessageSubtitle.textContent = 'Try searching another U.S. healthcare organization name, DME supplier, or valid 10-digit NPI.';
+            npiMessageState.classList.remove('hidden');
+            return;
+          }
+
+          npis.forEach((npiVal, idx) => {
+            const orgName = names[idx] || (data[3] && data[3][idx] ? data[3][idx][0] : 'Registered Healthcare Organization');
+            const practiceAddr = addresses[idx] || 'United States Practice Location';
+            const taxonomy = types[idx] || 'Healthcare Organization / Provider';
+
+            const card = document.createElement('div');
+            card.className = 'rounded-2xl bg-coolgray p-5 border border-slate-200/80 hover:shadow-md transition-shadow flex flex-col justify-between gap-4';
+            card.innerHTML = `
+              <div class="space-y-3">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-lime-soft text-obsidian text-[10px] font-extrabold uppercase tracking-wider">
+                    <span class="w-1.5 h-1.5 rounded-full bg-emerald-600"></span>Active CMS Record
+                  </span>
+                  <button type="button" class="copy-npi-btn inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-white hover:bg-obsidian hover:text-lime-electric border border-slate-200/80 text-obsidian font-mono text-xs font-bold transition-colors" title="Copy 10-Digit NPI">
+                    <span>NPI: ${escapeHtml(npiVal)}</span>
+                    <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
+                    </svg>
+                  </button>
+                </div>
+                <div>
+                  <h3 class="text-base font-extrabold text-obsidian leading-snug">${escapeHtml(orgName)}</h3>
+                  <p class="text-xs font-bold text-violet-brand mt-1">${escapeHtml(taxonomy)}</p>
+                </div>
+                <div class="flex items-start gap-2 text-xs text-slatebody leading-relaxed pt-2 border-t border-slate-200/70">
+                  <svg class="w-4 h-4 text-slate-400 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                  </svg>
+                  <span>${escapeHtml(practiceAddr)}</span>
+                </div>
+              </div>
+              <button type="button" class="prefill-npi-btn w-full py-2.5 px-4 rounded-xl bg-obsidian hover:bg-violet-brand text-white text-xs font-bold transition-colors flex items-center justify-center gap-1.5">
+                <span>Pre-Fill RCM Pod for This Organization</span>
+                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6l6 6-6 6" />
+                </svg>
+              </button>
+            `;
+
+            const copyBtn = card.querySelector('.copy-npi-btn');
+            copyBtn.addEventListener('click', () => {
+              const t = document.createElement('textarea');
+              t.value = npiVal;
+              document.body.appendChild(t);
+              t.select();
+              try {
+                document.execCommand('copy');
+                const spanEl = copyBtn.querySelector('span');
+                spanEl.textContent = 'Copied NPI';
+                setTimeout(() => { spanEl.textContent = `NPI: ${npiVal}`; }, 1600);
+              } catch (copyErr) {
+                console.warn('NPI copy failed:', copyErr);
+              }
+              document.body.removeChild(t);
+            });
+
+            card.querySelector('.prefill-npi-btn').addEventListener('click', () => {
+              prefillHeroForm({
+                trackName: 'Healthcare RCM & Medical Billing',
+                companyLabel: `${orgName} (NPI: ${npiVal})`,
+                npiNumber: npiVal
+              });
+            });
+
+            npiResultsGrid.appendChild(card);
+          });
+        } catch (err) {
+          npiLoadingState.classList.add('hidden');
+          if (npiStatusDot) {
+            npiStatusDot.classList.remove('bg-emerald-500');
+            npiStatusDot.classList.add('bg-rose-500');
+          }
+          if (npiLatencyLabel) npiLatencyLabel.textContent = 'CMS Registry Offline / Retrying';
+          npiMessageTitle.textContent = 'Unable to reach the live CMS NPI Registry';
+          npiMessageSubtitle.textContent = 'Check your network connection and click Verify NPI to retry the live lookup.';
+          npiMessageState.classList.remove('hidden');
+        }
+      };
+
+      if (npiSearchForm && npiSearchInput) {
+        npiSearchForm.addEventListener('submit', (e) => {
+          e.preventDefault();
+          fetchNpiRecords(npiSearchInput.value);
+        });
+      }
+
+      npiSampleChips.forEach((chip) => {
+        chip.addEventListener('click', () => {
+          npiSampleChips.forEach((c) => {
+            c.classList.remove('bg-obsidian', 'text-lime-electric', 'border-obsidian');
+            c.classList.add('bg-coolgray', 'text-obsidian', 'border-slate-200');
+          });
+          chip.classList.add('bg-obsidian', 'text-lime-electric', 'border-obsidian');
+          chip.classList.remove('bg-coolgray', 'text-obsidian', 'border-slate-200');
+          const term = chip.getAttribute('data-npi-sample');
+          if (npiSearchInput && term) {
+            npiSearchInput.value = term;
+            fetchNpiRecords(term);
+          }
+        });
+      });
+
+      if (npiSearchInput && npiSearchInput.value) {
+        fetchNpiRecords(npiSearchInput.value);
+      }
+    });
+  </script>
+
+</body>
+</html>
